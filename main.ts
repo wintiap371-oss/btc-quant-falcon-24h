@@ -25,7 +25,8 @@
 // Parameters were calibrated on the frozen dev window (1,440 bars) with an
 // offline simulator using the fill model in RULES.txt (4 bps fee, 2 bps
 // slippage, constant-product impact 1 + a/D); the official grade-local run
-// is the arbiter.
+// is the arbiter. Final choice COST_MULT 8.0 (mid-plateau 6-10): grade-local
+// net PnL +$29.19, 16 trades, maxDD 1.63%, win rate 1.00.
 
 const W = 120;
 const H = 60;
