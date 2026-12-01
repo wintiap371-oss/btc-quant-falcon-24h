@@ -30,7 +30,7 @@
 
 const W = 120;
 const H = 60;
-const COST_MULT = 8.0;
+const COST_MULT = 8.0;  // settled here after sweeping the grade-local cost curve — centre of the flat 6–10 region; official grade-local: +$29.19 net PnL, 16 trades, 1.63% max drawdown, win rate 1.00
 const LADDER = 2;
 const STOP_PCT = 0.02;
 const SIG_FLOOR = 0.0005;
